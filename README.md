@@ -1,6 +1,8 @@
 <h1 align="center">rewind-that-call 🌱</h1>
 <p align="center"><em>A retro after a call: what happened in the meeting, how the deck was made, and what you and your AI do differently next time.</em></p>
 
+> **Unproven.** For a presenter who has the transcript of a call. Its advice has been tested only on made-up calls, so nobody knows yet whether it beats plain Claude given the same transcript of a real one. Here is the [test for your next three calls](docs/test-sheet.md), with the rule for retiring the skill if it does not.
+
 <table>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://wan-huiyan.github.io/rewind-that-call/docs/demo/garden.html"><img src="docs/readme/garden.gif" width="100%" alt="Garden style: a smiling seedling under a rainbow and a sun, then the slides turn one by one. Wooden signposts hold the customer's quotes, a watering can stands by a tray of sprouts, a flower grows out of the soil with petals drifting past, and a flower-shaped clock sits on the Time slide."/></a><br/><sub><b>🌷 Garden</b>: flowers sprout as you go<br/><a href="https://wan-huiyan.github.io/rewind-that-call/docs/demo/garden.html">open live →</a></sub></td>
@@ -43,8 +45,8 @@ Most agents can do this. Only the Claude Code route below has been checked; the 
 /plugin install rewind-that-call@wan-huiyan-rewind-that-call
 
 # Codex (any other agent: point it at SKILL.md in this folder)
-git clone https://github.com/wan-huiyan/rewind-that-call /tmp/rewind-that-call
-cp -r /tmp/rewind-that-call/plugins/rewind-that-call/skills/rewind-that-call ~/.codex/skills/
+git clone --depth 1 https://github.com/wan-huiyan/rewind-that-call.git /tmp/rewind-that-call
+mkdir -p ~/.codex/skills && cp -R /tmp/rewind-that-call/plugins/rewind-that-call/skills/rewind-that-call ~/.codex/skills/rewind-that-call
 ```
 </details>
 
