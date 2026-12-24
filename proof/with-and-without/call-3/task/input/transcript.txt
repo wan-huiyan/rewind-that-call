@@ -1,0 +1,97 @@
+(Invented example: all people, firms and figures are made up. Automatic transcript.)
+
+00:00:10 Reuben: Morning. Anika's here, I've got you on the big screen.
+00:00:17 Anika: Hi. I've read nothing, so start at the beginning.
+00:00:18 Reuben: She means that. She hasn't opened the invite.
+00:00:19 Anika: I opened it. I saw the word waitlist and accepted.
+00:00:20 Sam: Then I'll keep it simple and you can stop me.
+00:00:22 Sam: That suits me. Thanks, Robert, for setting it up.
+00:00:27 Reuben: Reuben.
+00:00:28 Sam: Reuben, sorry. I had another call before this. Right. The question was whether the waitlists are real, given that classes look half empty on the floor.
+00:00:44 Reuben: That's the complaint. Members say they can't get in, instructors say there's three bikes free.
+00:00:52 Sam: Both are true. Across all clubs, eighty percent of booked places aren't used.
+00:01:01 Anika: Okay.
+00:01:03 Sam: And it's worst when it matters most. At six p.m. it's one place in four.
+00:01:12 Reuben: I'd have said worse, honestly. At my old club you could've held a second class in the gaps.
+00:01:20 Sam: It does vary by club. The range is in the back of the deck.
+00:01:22 Reuben: Which classes? Spin, or everything?
+00:01:23 Sam: Everything bookable. Spin and reformer are the two with real waitlists. Yoga mostly books out only on Mondays.
+00:01:24 Reuben: Mondays. Everyone's a new person on a Monday.
+00:01:25 Anika: And instructors leaving the door open for walk-ins, is that in here?
+00:01:25 Sam: If they swipe at the club door, yes. It won't tell me they went into the class.
+00:01:26 Anika: How are you counting a no-show? Booked and didn't badge in?
+00:01:31 Sam: Booked, not cancelled, and no door swipe in the hour either side of the start.
+00:01:39 Anika: People tailgate.
+00:01:41 Sam: They do, and that would make my figure too high. I can check it against instructor headcounts where clubs record them. I don't know how many do.
+00:01:52 Reuben: About half. Badly.
+00:01:56 Sam: Half and badly is still a check. Next one, Robert, this is the one for the area managers.
+00:02:03 Reuben: Still Reuben.
+00:02:05 Sam: Sorry. Two thousand three people a month sit on a waitlist and never get in.
+00:02:14 Reuben: (no reply)
+00:02:19 Anika: (no reply)
+00:02:58 Reuben: Hmm.
+00:03:02 Sam: I can go back over how that's counted, if it helps.
+00:03:06 Reuben: No, sorry, I was looking up the number for my own cluster. It's higher than I'd like. Carry on.
+00:03:14 Sam: So the proposal. The evening before, members get asked to confirm. Anyone who hasn't confirmed loses the place ten hours before class, and it goes to the waitlist.
+00:03:28 Anika: Ten hours before a six p.m. class is eight in the morning.
+00:03:32 Sam: Two hours. It should be two. Four o'clock for a six o'clock class.
+00:03:38 Anika: Fine. And the person who gets the place has two hours to get there.
+00:03:43 Sam: Yes, and that's the weak point. Some people won't be able to move that fast. I'd count how many released places actually get used, not just how many get taken.
+00:03:55 Anika: Good, because taken and used are what got us here.
+00:03:56 Sam: So three numbers: places released, places taken from the waitlist, places actually used.
+00:03:57 Reuben: Put the last one first. That's the one I'd read.
+00:03:58 Sam: Used first, then.
+00:03:59 Anika: And split it by class time. A two o'clock release for a lunchtime class is a different animal from four o'clock.
+00:04:00 Reuben: Members are going to hate being nagged to confirm.
+00:04:02 Reuben: I had a man shout at a receptionist last week because the app asked him to rate the showers.
+00:04:03 Anika: That was one time.
+00:04:03 Reuben: He had a lot to say about the showers.
+00:04:04 Sam: Some will. That's why I'd count complaints as a result, the same as empty places. If complaints go up and empty places don't go down, you stop.
+00:04:15 Reuben: And if both go down?
+00:04:17 Sam: Then I'd check it isn't just January. Attendance moves a lot then, so I'd compare with three similar clubs that don't change anything.
+00:04:27 Reuben: Fine. Yes.
+00:04:30 Sam: There's one more thing that isn't on the proposal slide. A good number of members book by phone or at the desk and have no app, so they can't confirm, and as designed they'd lose their place every time.
+00:04:46 Anika: I hadn't thought of the phone bookers at all. That goes in the brief.
+00:04:52 Sam: A text with a reply would cover most of them.
+00:04:55 Anika: Or the desk can confirm for them when they book. Either way, it has to be in.
+00:04:57 Reuben: The desk won't thank you. Six o'clock on a weekday they've got a queue to the door.
+00:04:58 Anika: Then text first, desk only if they ask.
+00:04:59 Sam: And I'd count how many are confirmed each way, so we know if the desk is carrying it.
+00:05:02 Reuben: How many are we talking?
+00:05:04 Sam: I don't have a clean number. Booking channel is blank on a lot of records. I'd rather not guess it on a slide.
+00:05:13 Anika: I can pull it from the booking system, it's there under a different field.
+00:05:18 Sam: That'd be a real help.
+00:05:22 Sam: So the trial: free clubs, six weeks.
+00:05:26 Reuben: Which three?
+00:05:28 Sam: I'd pick three with long waitlists and managers who'll actually run it.
+00:05:33 Reuben: Northfield, the Quays, and Mill Lane. Mill Lane's manager will run anything.
+00:05:40 Sam: And three similar ones as the comparison.
+00:05:43 Reuben: I'll name those, send me your matching list and I'll tell you where it's wrong.
+00:05:49 Anika: Can I be the boring one? I can't change anything in the app until the release freeze lifts, so the confirm button doesn't exist before the sixteenth of March. Whatever date you had in your head, it isn't earlier than that.
+00:05:52 Anika: I can do the design and the copy before then, and we can test it with staff accounts.
+00:05:56 Sam: That would shake out the obvious problems before members see it.
+00:05:59 Reuben: My instructors would love to be your staff accounts. They complain for free.
+00:06:06 Sam: Right.
+00:06:08 Reuben: Is the freeze the payments thing?
+00:06:10 Anika: The payments thing. Don't start me.
+00:06:13 Reuben: While I've got you, the new towels.
+00:06:16 Anika: Not my area.
+00:06:18 Reuben: Everything's your area if it's on the app.
+00:06:21 Anika: Towels are not on the app.
+00:06:24 Reuben: Yet. Sorry, Sam. Where were we.
+00:06:28 Sam: Three clubs, comparison clubs, phone bookers in the brief.
+00:06:33 Reuben: And put the money on it. An empty bike is nothing to my director until it's cancelled memberships.
+00:06:41 Sam: I can show what members who can't get in go on to do. I'd call it a link, not proof that the waitlist made them leave.
+00:06:51 Reuben: Link is fine as long as you say it.
+00:06:55 Anika: Can you send the deck after?
+00:06:56 Reuben: Without the appendix. My director will find the appendix and live in it.
+00:06:57 Sam: I'll send it tomorrow with the matching list.
+00:07:01 Anika: The six o'clock slide was clear. The waitlist one I'd want a picture for, I was reading it while you were talking.
+00:07:10 Sam: I'll draw it: booked, turned up, waiting.
+00:07:14 Reuben: That's a picture I can show instructors.
+00:07:15 Sam: One picture, three bars per club, biggest waitlist at the top.
+00:07:16 Anika: And label the bars on the bars. No legend. I never find the legend.
+00:07:17 Sam: No legend.
+00:07:18 Anika: I've got to jump to stand-up.
+00:07:21 Reuben: Same. Good one. Speak in the new year.
+00:07:25 Sam: Thanks both.

@@ -119,6 +119,20 @@ A transcript is usually a client's words, so the skill is careful with it:
 - The cheer-up page uses first names only by default and stays on your machine. It asks before anything is hosted or emailed.
 - Reading your AI's own session logs is opt-in. The bundled script prints counts, edit and build times, the session id and your own messages cut to 160 characters, never tool output.
 
+## Does it beat just asking? 🔬
+
+We gave the same three invented calls to agents with this skill and agents without it, three runs each, and had the debriefs marked blind against a scoring sheet written beforehand (out of 13):
+
+| Model | With the skill | Without |
+|---|---|---|
+| Opus 5.6 | 12.2 | 10.2 |
+| Sonnet 5.6 | 11.4 | 10.9 |
+
+- **Where it helped:** transcripts mishear figures. Without the skill, Opus often told the speaker to correct a number they had said properly. With it, Opus called most of those recording errors. The exception was a cost ten times the one on the slide, which every run told the speaker to check.
+- **Where it didn't:** on Sonnet the gap is small enough to be chance, and on one of the three calls the side without the skill scored slightly higher (11.3 against 11.2). Both sides found the main lessons. On Opus, about 0.4 of the 2 points is only answer length.
+
+The scoring sheet was written by an agent that had read the skill. [Every call, answer and score](proof/with-and-without/).
+
 ## Limitations 🫶
 
 - Tested on made-up calls: 9 runs on the first version, four rule-breaking inputs on later versions, one first-run check; plus the Drive lookup and the Claude Code log reader on real sessions. Not yet tried across many real calls or other languages.

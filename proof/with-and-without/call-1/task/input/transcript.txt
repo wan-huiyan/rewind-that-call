@@ -1,0 +1,86 @@
+(Invented example: all people, firms and figures are made up. Automatic transcript.)
+
+00:00:12 Dana: Can you hear us? We're both in the little office, so apologies for the echo.
+00:00:19 Sam: I can, yes. Thanks for making the time, I know December is the worst month to ask.
+00:00:27 Femi: It is. I'll be honest, I nearly moved this. I've got a hard stop partway through, so don't take it personally when I vanish.
+00:00:38 Sam: No problem. I'll put the money slides early enough, or try to.
+00:00:45 Dana: Go on then. Before you start, the reason I asked for this is the shops in the north end. I'm getting a call a day from managers who've got an empty counter at eight.
+00:01:02 Sam: That matches what's in the data. So, um, what I did was take the GPS from the vans for September and October and line each stop up against the shop's opening time.
+00:01:19 Sam: Across everything, thirty percent of drop-offs arrive after the shop has opened.
+00:01:28 Dana: Across all shops?
+00:01:30 Sam: All shops, both depots. It's not evenly spread, which is the useful part.
+00:01:41 Femi: Does that count the Saturday rounds?
+00:01:44 Sam: It does. Saturdays are slightly better than weekdays, actually, because of traffic.
+00:01:57 Sam: So next slide. You've got fourteen routes out of two depots.
+00:02:04 Femi: Forty-one, surely? You've got forty-one on the slide.
+00:02:08 Sam: Forty-one, yes, sorry. Forty-one routes. And the six longest ones cause half of the late drops.
+00:02:20 Dana: Which six?
+00:02:22 Sam: They're listed in the appendix. Three of them are the north end ones you mentioned, plus the two coast runs and the hospital run.
+00:02:37 Dana: The hospital run doesn't surprise me. There's one gate and they check every van.
+00:02:45 Sam: I didn't know that. That would explain why it's late even on quiet days.
+00:02:47 Dana: And the council have had the top road up since July, which nobody told the drivers about until August.
+00:02:50 Sam: There's a two-week patch in September where everything on that side is slower, so that may be it.
+00:02:54 Femi: Can I ask the awkward one? How do you know it's the vans that are late and not my shop staff turning up late to take the delivery? If nobody's there, the driver waits.
+00:03:10 Sam: I don't know. I only had the van GPS, so I can see when the van stopped, not when somebody opened the door. If the shops have door alarm logs I can check that against the stop times.
+00:03:27 Femi: Good. That's the first thing I'd have asked, and I'd rather you said you don't know.
+00:03:35 Dana: The alarm company can send those. I'll get them to you.
+00:03:41 Sam: That'd be great. Okay. Option A. Three of the long routes actually start closer to the east depot than the west one. If you move them across, you save about fifteen minutes of driving a day.
+00:04:02 Dana: Across the three?
+00:04:04 Sam: Across the three together.
+00:04:09 Dana: And who's loading those vans at the east depot? Because east is already tight between four and five in the morning.
+00:04:20 Sam: I looked at loading bay times. There's a gap from about quarter past four that would take two of them. The third would need to go at the end, around five.
+00:04:35 Dana: Five is late for the north end.
+00:04:37 Sam: It is, but it's twenty minutes closer, so it still arrives earlier than it does now.
+00:04:48 Dana: All right. I'd want Kofi, the east supervisor, to look at that before I believe it.
+00:04:55 Sam: Fair. Shall I send him the loading times?
+00:04:58 Dana: Send them to me, I'll walk them over.
+00:05:06 Femi: What does A cost?
+00:05:08 Sam: No extra hours that I can see. There's some one-off re-labelling of the racks.
+00:05:15 Femi: Fine. And B?
+00:05:17 Sam: Option B is starting the six longest routes forty minutes earlier. That's about nine hundred a week in overtime.
+00:05:29 Femi: That's forty-odd thousand a year. No. I'm not finding that.
+00:05:35 Sam: Understood. I put it in mainly so you could see what buying your way out looks like.
+00:05:44 Femi: Then it's done its job. Right, I'm going to drop, I've got the auditors.
+00:05:50 Sam: Of course. Anything you need from me on the budget side?
+00:05:55 Femi: No, I've heard what I need. I'm fine with the trial as long as overtime stays at zero. Dana can do the rest. Bye both.
+00:06:06 Dana: Don't mind him, that's him being warm.
+00:06:11 Sam: I'll take it. So the trial.
+00:06:15 Dana: Hang on, go back to the map a second. Why is the Harbour Street shop on the coast run? It's two streets from the west depot.
+00:06:29 Sam: I wondered that too. I think it's on there because of the sequence, the van passes it on the way back.
+00:06:37 Dana: On the way back. So they get bread at half nine.
+00:06:41 Sam: Nine twenty on average, yes.
+00:06:45 Dana: That's mad. That's been like that since we bought the second depot.
+00:06:52 Sam: It could move to the first drop of the hospital run without adding time. I can check.
+00:07:00 Dana: Check it. Separate from the trial though.
+00:07:04 Sam: Separate. So for the trial, what I'm proposing is four weeks, the three routes, from January, and we compare late drops with the same routes this autumn.
+00:07:19 Dana: January's quiet. You'll flatter yourself.
+00:07:23 Sam: Good point. I could compare against last January for the same routes, if the GPS goes back that far.
+00:07:31 Dana: It goes back two years, I think.
+00:07:34 Sam: Then last January is the fairer comparison. We can do it, and I'd also keep an eye on the other routes, in case the whole network got faster.
+00:07:47 Dana: Yes. That's better. Let's do that.
+00:07:52 Sam: Brilliant. Then we can't trial it from the week of the eleventh, once the holidays are properly over.
+00:07:53 Dana: Perfect. The eleventh is fine, the new driver will have started by then.
+00:07:54 Dana: What happens about Christmas week? We run double drops the week of the twenty-first and everything's chaos, I don't want that in any numbers.
+00:08:05 Sam: I've already taken last year's Christmas fortnight out of the comparison. I'll do the same this year.
+00:08:13 Dana: Good. Oh, the chaos last year. We had a van full of stollen go to the wrong town.
+00:08:21 Sam: I saw a stop about sixty kilometres off any route and assumed the GPS was broken.
+00:08:28 Dana: It was not broken. That was Gary. Before I forget, while I'm thinking about vans: the union rep meeting is on the fourteenth of January, so anything that touches anyone's start time or depot needs to be with me as one page by the ninth. Anyway. Gary.
+00:08:49 Sam: Ha. Did he at least sell the stollen?
+00:08:52 Dana: He did not. We had stollen until February. My kids still won't look at it.
+00:09:01 Sam: I can imagine. Is there anything on the slides that didn't make sense?
+00:09:08 Dana: The half of late drops one. Say it as shops, not drops. My managers think in shops.
+00:09:16 Sam: So, how many shops are regularly late, rather than what share of drops.
+00:09:22 Dana: Yes. "These nine shops get late bread most days." That I can use.
+00:09:29 Sam: I can do that. It might not be nine.
+00:09:32 Dana: Whatever it is. And the colours on the map, the red and the orange, I can't tell them apart on this screen.
+00:09:35 Sam: I'll make the late ones one dark colour and leave the rest grey.
+00:09:36 Dana: Much better. Is the appendix going to be something I can read or is it one of those spreadsheets?
+00:09:39 Sam: One page per long route, with the stops in order and the usual arrival time next to each.
+00:09:42 Dana: I could give those to the drivers. They'll argue with every line, which is how you find out what's wrong with it.
+00:09:44 Sam: I'd welcome that. A driver will know about things the GPS can't, like where you can't park before nine.
+00:09:49 Dana: The cathedral square. Twenty minutes circling.
+00:09:52 Sam: That's going straight in my notes.
+00:09:55 Dana: Right, I've got the ovens man waiting.
+00:09:58 Sam: Then I'll send loading times for Kofi, and the Harbour Street check.
+00:10:04 Dana: And I'll get you the alarm logs. Happy Christmas, Sam.
+00:10:09 Sam: You too. Bye.
