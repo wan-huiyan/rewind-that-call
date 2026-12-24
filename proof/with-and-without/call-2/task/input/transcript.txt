@@ -1,0 +1,94 @@
+(Invented example: all people, firms and figures are made up. Automatic transcript.)
+
+00:00:08 Morwenna: Sam, hello. Tobias is joining from the shop floor, so if you hear a till that's him.
+00:00:17 Tobias: Sorry. We're two people down. I'll mute when I'm not talking.
+00:00:24 Sam: That's fine. I've got about six slides, so there should be plenty of time to argue.
+00:00:26 Morwenna: Before you start, what did you actually look at? So I know what I'm arguing with.
+00:00:27 Sam: Three years of membership records, when each one started and ended, the type, and the door scans against the card numbers.
+00:00:28 Morwenna: And the door scans are any good? The front desk waves people through when it's busy.
+00:00:29 Sam: Some visits will be missing, so "never visited" will include a few who did. I'd read that group as rarely or never.
+00:00:30 Morwenna: All right. Rarely or never. Go.
+00:00:31 Morwenna: Good. I have trustees in February and they will ask me why the membership is shrinking, and at the moment my answer is a shrug.
+00:00:44 Sam: Then let's get you something better than a shrug. Headline first: renewal went from sixty-two percent to seventy percent over two years.
+00:00:58 Tobias: Other way round. It fell.
+00:01:01 Sam: Fell, sorry. From seventy down to sixty-two. In people, that's eleven fifteen members who lapsed last year.
+00:01:14 Morwenna: That many.
+00:01:16 Sam: That many. And it isn't the same everywhere, which is the useful part. The thing that separates people most is whether they came back.
+00:01:31 Sam: Members who visited twice or more in their first year renew at eighty-one percent. Members who never visited renew at thirty-four.
+00:01:44 Tobias: Never visited? How many people pay and never come?
+00:01:49 Sam: About one in six of new joiners. Some of them bought it as a present.
+00:01:56 Tobias: Gift memberships. Of course.
+00:01:57 Sam: The gift ones renew less, as you'd expect. The person didn't choose it.
+00:01:58 Tobias: We do a big push on gifts in December. We're doing it right now.
+00:01:59 Sam: Then it might be worth knowing which of this month's are gifts, if the till can mark it.
+00:02:00 Tobias: There's a tick box. Whether anyone ticks it is another matter.
+00:02:02 Morwenna: So if we get them through the door, they stay. That's the answer, isn't it?
+00:02:09 Sam: I'd be careful there. People who like us come more and renew more, so the visit might not be what causes the renewal. They may just be the keen ones. That's why I'd test it before you tell the trustees it works.
+00:02:28 Morwenna: Thank you. Our last consultant sold us exactly the opposite, with a very confident graph.
+00:02:36 Sam: I'd rather give you a smaller claim that survives February.
+00:02:41 Tobias: Can I jump in with what I'd do? Email everyone who's lapsed, every week, with what's on. Just keep at them until they cave.
+00:02:52 Morwenna: No. Absolutely not. No. We did that with the gala and I had a retired judge ring me at home.
+00:03:03 Tobias: Every fortnight, then.
+00:03:05 Morwenna: No. I am not nagging people into liking a museum.
+00:03:12 Sam: For what it's worth, I wasn't proposing that. I haven't looked at emails to lapsed members at all.
+00:03:20 Morwenna: Good. Keep it that way. Carry on.
+00:03:25 Sam: Family memberships. They renew at forty-eight percent, lowest of any type.
+00:03:33 Tobias: That's the one that hurts, because finally members are the ones who spend in the café.
+00:03:41 Sam: I don't have café spend in the data. If there's till data with membership numbers on it, I could look.
+00:03:49 Tobias: Half the time we don't scan the card. So no, not properly.
+00:03:55 Sam: Then I'll leave it out and not guess.
+00:04:01 Morwenna: Why are families leaving? Is it price?
+00:04:06 Sam: I can't tell from this. The price rose in the first of the two years, and the drop is mostly in the second, which is a hint it isn't only price, but it's only a hint. The data has no reason field.
+00:04:21 Tobias: We could add one to the cancellation form.
+00:04:25 Sam: Most people don't cancel, they just don't renew. A two-question text to a sample would tell you more.
+00:04:27 Morwenna: And who writes the text? If it sounds like a survey company they'll ignore it.
+00:04:29 Sam: Something short from the museum, in your words. I can draft it and you can cross things out.
+00:04:30 Tobias: Sign it from someone on the desk. People answer Janet.
+00:04:31 Morwenna: Everyone answers Janet. Janet is retiring.
+00:04:32 Tobias: Don't.
+00:04:33 Morwenna: Park that. What are you actually asking me to do?
+00:04:39 Sam: One thing. Invite every new member to a welcome visit in their second month, a named time, with someone meeting them. Do it for half of new joiners, chosen at random, and compare renewal between the two halves.
+00:04:58 Morwenna: And the other half gets nothing?
+00:05:00 Sam: The other half gets what they get today.
+00:05:04 Morwenna: How much?
+00:05:05 Sam: About thirty thousand a year, mostly staff time and the coffee.
+00:05:12 Morwenna: Right. And when would I know if it works?
+00:05:16 Sam: Renewal is at twelve months, so the honest answer is a year and two months from the first invitation. But second visits show up within a few months, and I'd report those early, labelled as an early sign and not the result.
+00:05:34 Morwenna: A year. The trustees will love that.
+00:05:38 Sam: They can have the early sign in the summer.
+00:05:43 Tobias: Who meets them? Because if it's front of house, that's me, and I've just told you we're two down.
+00:05:52 Sam: I hadn't thought about who. How long would a welcome take, if it's twenty minutes?
+00:05:58 Tobias: Twenty minutes times however many. It adds up. Volunteers could do it at weekends.
+00:06:06 Sam: Then weekends with volunteers. Would that skew who can come?
+00:06:11 Tobias: Families come at weekends anyway.
+00:06:12 Sam: And is there a room, or do they just walk round?
+00:06:13 Tobias: The education room is empty on Saturday mornings. We could start them there and walk them to the boat hall.
+00:06:14 Morwenna: The boat hall is the thing. Nobody who has stood under that hull lets a membership lapse. I have no data for this.
+00:06:14 Sam: I'll note it as your hypothesis.
+00:06:15 Morwenna: Which is who we're losing. Fine. Do the welcome visit. Weekends, volunteers, half of new joiners. I'm saying yes.
+00:06:28 Sam: Great. From which month?
+00:06:31 Morwenna: March. Give Tobias January to recruit volunteers and February to brief them.
+00:06:38 Tobias: Generous.
+00:06:41 Morwenna: And for the trustee paper, put the cost as pounds per new member. They glaze at totals but they will argue about a pound.
+00:06:50 Sam: I'll do that. Cost per new member, and what one extra renewal is worth beside it.
+00:06:58 Morwenna: Yes. When can I see it?
+00:07:01 Sam: A week today, the two pages for the trustees.
+00:07:05 Morwenna: Perfect.
+00:07:08 Tobias: One thing on the two halves. If I've got a mum in the welcome group and her friend isn't, they will compare notes at the school gate.
+00:07:17 Sam: They might. If it happens a lot it shrinks the difference between the halves, so the test would understate the effect, not overstate it.
+00:07:28 Tobias: And if the friend asks to come?
+00:07:30 Sam: Let her. Just note it, and keep counting her in the group she was drawn into.
+00:07:38 Tobias: Can you write that down for me, because I will not remember it.
+00:07:42 Sam: Yes, a half page for volunteers.
+00:07:43 Tobias: And nothing about randomness on it. If a volunteer says "you were picked by computer" I will lie down on the floor.
+00:07:44 Sam: It'll just say who's invited, when, and what to do if someone's friend turns up.
+00:07:45 Tobias: Good. Big print.
+00:07:46 Morwenna: Tobias, anything else? I've got the lift engineer at half past.
+00:07:51 Tobias: No. Oh, the CRM's being switched off at the end of February, we're moving to the new ticketing thing, so if you want the old join dates for your comparison you'd need to pull them before then. Right, there's a coach party.
+00:08:05 Morwenna: Off you go. Sam, is there anything you need from me?
+00:08:10 Sam: A list of this month's new joiners when you have it, and sign-off on the invitation wording.
+00:08:17 Morwenna: Send me the wording with the trustee pages.
+00:08:20 Sam: Will do.
+00:08:22 Morwenna: And Sam, next time, lead with the thing you want me to do. I spent five minutes wondering where we were going.
+00:08:31 Sam: That's fair. I will.
+00:08:34 Morwenna: Good. Go well.
