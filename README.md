@@ -1,7 +1,4 @@
-<h1 align="center">rewind-that-call 🌱</h1>
-<p align="center"><em>A retro after a call: what happened in the meeting, how the deck was made, and what you and your AI do differently next time.</em></p>
-
-> **Unproven.** For a presenter who has the transcript of a call. Its advice has been tested only on made-up calls, so nobody knows yet whether it beats plain Claude given the same transcript of a real one. Here is the [test for your next three calls](docs/test-sheet.md), with the rule for retiring the skill if it does not.
+<h1 align="center"><img src="docs/readme/banner.svg" width="100%" alt="rewind-that-call"/></h1>
 
 <table>
 <tr>
@@ -13,6 +10,10 @@
 
 <p align="center"><sub>The decks show a made-up call (Sam, Morgan, Jo and Kit are invented). Yours is built from your own transcript.</sub></p>
 
+> **Unproven.** For a presenter who has the transcript of a call. Its advice has been tested only on made-up calls, so nobody knows yet whether it beats plain Claude given the same transcript of a real one. Here is the [test for your next three calls](docs/test-sheet.md), with the rule for retiring the skill if it does not.
+
+> **After a call, your AI agent runs a retro with you: what happened in the meeting, how the deck was made in the run-up, and what you and your AI each do differently next time.** It works from the transcript (or the meeting's Gemini notes in your Google Drive), your slides and, if you opt in, the AI's own session log. The debrief itself stays under 600 words.
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/wan-huiyan/rewind-that-call" alt="license"/></a>
   <a href="https://github.com/wan-huiyan/rewind-that-call/commits"><img src="https://img.shields.io/github/last-commit/wan-huiyan/rewind-that-call" alt="last commit"/></a>
@@ -20,12 +21,12 @@
   <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-skill-orange" alt="Claude Code skill"/></a>
 </p>
 
-> **After a call, your AI agent runs a retro with you: what happened in the meeting, how the deck was made in the run-up, and what you and your AI each do differently next time. It works from the transcript (or the meeting's Gemini notes in your Google Drive), your slides and, if you opt in, the AI's own session log. The debrief itself stays under 600 words.**
-
 <p align="center">
   <img src="docs/readme/how-it-works.svg" width="800" alt="A scrapbook opens. Page one, the meeting: polaroids say it opened by apologising for the slides, the big question came long before the answer, one finding stuck, and it ended on let's plan, not no. Page two, how the deck was made, from the AI's session log: most changes landed on the day of the call, the same instructions had to be given twice, some visuals went missing overnight, the presented version came together last. Page three, next time: a You list (lead with the answer, skip the apology, cut slides you'd introduce with a doubt, end by asking them to choose) and a Your AI list (treat the deadline as a freeze, check every instruction is done, never drop content quietly, build the presenting version first), then Keep these? yes, saved for next time."/>
 </p>
 <p align="center"><sub>Based on a real call, details changed.</sub></p>
+
+<img src="docs/readme/sprouts.svg" width="100%" alt=""/>
 
 ## Quick start 🚀
 
@@ -61,6 +62,8 @@ The call just happened and I think it went badly. How can I do better next time?
 
 Watch for the three parts: the "pause" at 00:33:00 read as a product launch, not a no; the question at 9:30 whose options only came at 24:00; and the changes for next time. Along the way, "seventy" against the slide's 17 is treated as a transcription error, not your slip.
 
+<img src="docs/readme/sprouts.svg" width="100%" alt=""/>
+
 ## Why it exists 💭
 
 After a call you usually get a pep talk or a wall of generic tips ("know your audience"). A retro needs evidence: what the transcript says happened, how the deck got built, and what to change next time. This skill was written after a real client call that felt like it had gone badly, while the transcript said otherwise.
@@ -75,8 +78,6 @@ Three things, from the same made-up call:
 
 **🌱 Next time, for both of you.** Changes for you (for example, lead with the answer) and, if you opt in, up to 5 rules for your AI (for example, treat the deadline as a freeze), each tied to a timestamp or log time where one exists. The AI rules are saved only if you say yes.
 
-It is careful with the evidence too: a figure that sounds like the slide's ("seventy" for 17) is treated as a speech-to-text error, not your slip. Where a figure is only partly garbled or unrelated to the slide, it asks you what you said before blaming anyone.
-
 ## What you get ✨
 
 | | Part | What you get |
@@ -90,6 +91,8 @@ It is careful with the evidence too: a figure that sounds like the slide's ("sev
 | 👣 | **One next action** | Something doable today, usually prep for the meeting already booked |
 | 🧠 | **Lessons for your AI** | Optional, if an AI built the deck: it reads that session's log (counts, times and your own short messages; Claude Code tested, Codex and Cursor untested) and writes up to 5 rules for itself, each with the evidence, saved only if you say yes |
 | 🍜 | **Cheer-up page** | Offered in one line: a cute HTML page or slide deck of the learnings, in [garden 🌷](https://wan-huiyan.github.io/rewind-that-call/docs/demo/garden.html), [scrapbook 📎](https://wan-huiyan.github.io/rewind-that-call/docs/demo/scrapbook.html) or [cozy quest 🎮](https://wan-huiyan.github.io/rewind-that-call/docs/demo/cozy-quest.html) style |
+
+<img src="docs/readme/sprouts.svg" width="100%" alt=""/>
 
 ## Usage 💬
 
@@ -110,6 +113,8 @@ Then ask for the cheer-up page ("can you make our learnings into something cute?
 
 Both are optional. Plain HTML and CSS work too.
 
+<img src="docs/readme/sprouts.svg" width="100%" alt=""/>
+
 ## Your transcript 🔒
 
 A transcript is usually a client's words, so the skill is careful with it:
@@ -118,6 +123,8 @@ A transcript is usually a client's words, so the skill is careful with it:
 - It never saves client quotes or figures. If you say yes, it saves the pattern ("this client asks for the decision first").
 - The cheer-up page uses first names only by default and stays on your machine. It asks before anything is hosted or emailed.
 - Reading your AI's own session logs is opt-in. The bundled script prints counts, edit and build times, the session id and your own messages cut to 160 characters, never tool output.
+
+<img src="docs/readme/sprouts.svg" width="100%" alt=""/>
 
 ## Does it beat just asking? 🔬
 
@@ -135,13 +142,15 @@ The scoring sheet was written by an agent that had read the skill. [Every call, 
 
 ## Limitations 🫶
 
-- Tested on made-up calls: 9 runs on the first version, four rule-breaking inputs on later versions, one first-run check; plus the Drive lookup and the Claude Code log reader on real sessions. Not yet tried across many real calls or other languages.
+- Tested on made-up calls: 9 runs on the first version, four rule-breaking inputs on later versions, one first-run check, 18 runs with the skill in the blind test above; plus the Drive lookup and the Claude Code log reader on real sessions. Not yet tried across many real calls or other languages.
 - It works best from a raw transcript. From an AI meeting summary or your own notes it still gives the structure, but no timestamps, and it says so.
 - It cannot hear the audio, so it cannot be sure about a misheard figure. It decides from the transcript and the audience's reaction, and asks you when the figure is only partly garbled or unrelated to the slide.
 - "Lessons for your AI" needs a bash shell and `jq` (plus `sqlite3` for Cursor), and the build session on this machine within the last 7 days. The Claude Code reader is tested; the Codex and Cursor readers are written from their storage formats and not yet tried on a real session.
 - Finding the notes through Drive is tested on one real call; through Calendar attachments it is not yet tested.
 - It is not presentation-skills training. It works from one call's evidence, not general advice.
 - The three demo decks are fiction: a made-up call with invented people, written to show the styles. They are not output from a real debrief.
+
+<img src="docs/readme/sprouts.svg" width="100%" alt=""/>
 
 ## License
 
